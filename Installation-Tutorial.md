@@ -4,8 +4,8 @@ This package is installed via the Unity package manager.
 
 ### Step 1 : Copy the GitHub URL
 
-Copy this link: https://github.com/StarLightShadowsX/HierarchyStateMachine.git
-Alternatively, Open [the repository page](https://github.com/StarLightShadowsX/HierarchyStateMachine), click on the green button that says "Code" and click the small copy icon.
+Copy this link: https://github.com/StarLightShadowsX/HierarchyStateMachine.git  
+Alternatively, Open [the repository page](https://github.com/StarLightShadowsX/HierarchyStateMachine), click on the green button that says "Code" and click the small copy icon.  
 
 <img src="https://github.com/user-attachments/assets/d90e7f5b-7167-4a3e-89c0-8aeb49e143db" width="50%"/>
 
