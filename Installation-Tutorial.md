@@ -1,5 +1,3 @@
-# Installation Tutorial
-
 This package is installed via the Unity package manager.
 
 ### Step 1 : Copy the GitHub URL
