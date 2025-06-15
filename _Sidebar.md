@@ -5,9 +5,9 @@
 ### * [Tutorial - State Behavior Primer](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer)
 
 
-###Class Guide / API
+### Class Guide / API
 
-* [State]()
+#### * [State]()
 * [StateMachine]()
 * [StateBehavior]()
 * [StateLifeCycleEvents]()
