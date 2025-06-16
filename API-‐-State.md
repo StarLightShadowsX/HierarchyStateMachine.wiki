@@ -1,3 +1,5 @@
+# `State`
+
 Inherits from : `MonoBehaviour`
 
 ## Properties
@@ -5,31 +7,31 @@ Inherits from : `MonoBehaviour`
 ```Csharp
 bool Active { public get; internal set; }
 ```
-Whether this State is active.
+Indicates whether this `State` is currently active.  
 
 ---
 ```Csharp
 string name { public get; }
 ```
-The name of this `State` or `StateMachine`. Gotten from the gameObject.
+The name of this `State` or `StateMachine`, derived from the GameObject name.  
 
 ---
 ```Csharp
 StateType Type { public get; }
 ```
-The type of `State` this is, either `StateMachine`, Group, or End.
+The type of this `State`, either Group or End.  
 
 ---
 ```Csharp
 int Layer { public get; internal set; }
 ```
-The number of layers down this `State` is.
+The number of layers down this `State` is within the hierarchy.
 
 ---
 ```Csharp
 List<State> Children { public get; internal set; }
 ```
-The list of child `State`s.
+The child `States` of this `State`, if any exist.  
 
 ---
 ```Csharp
@@ -53,19 +55,19 @@ The currently active child `State`, if any exists.
 ```Csharp
 StateMachine Machine { public get; internal set; }
 ```
-The `StateMachine` owning this `State.`
+The `StateMachine` that owns this `State`.
 
 ---
 ```Csharp
 State Parent { public get; internal set; }
 ```
-The Parent `State` / `StateMachine`
+The parent `State` of this `State`. (Will be the `StateMachine` if highest layer.)
 
 ---
 ```Csharp
 StateBehavior[] Behaviors { public get; internal set; }
 ```
-The `StateBehavior`s attached to this `State` / `StateMachine`.
+The `StateBehavior`s associated with this `State`.
 
 ----
 ## Methods
@@ -80,12 +82,15 @@ Tells the `StateMachine` to begin Transitioning from its current `State` to this
 public State AddChildNode()
 ```
 Adds a child `State` below this `State` / `StateMachine`
+* `returns` : The newly created child state.
 
 ---
 ```Csharp
-public void Setup(StateMachine, State, int, bool = false)
+public void Setup(StateMachine, State, int, [bool])
 ```
 Sets up the `State`, its serialized connections, and its `StateBehavior`s
+
+Parameters:
 * `StateMachine machine` : The `StateMachine` that owns this `StateMachine` Tree
 * `State parent` : The parent `State`
 * `int layer` : The layer this `State` will find itself.
