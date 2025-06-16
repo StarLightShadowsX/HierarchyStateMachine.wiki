@@ -1,6 +1,6 @@
 # [Home](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki)
 
-### [Tutorial - Installation](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Installation-Tutorial)
+### [Tutorial - Installation](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-Installation)
 ### [Tutorial - State Machine Setup](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Machine-Setup)
 ### [Tutorial - State Behavior Primer](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer)
 ### [Tutorial - Signals](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-Signals) 
