@@ -6,7 +6,7 @@ Inherits from : [`StateBehavior`](https://github.com/StarLightShadowsX/Hierarchy
 
 ## Remarks
 
-"EVENT" is a dynamic type representing either a `UnityEvent` or an `UltEvent` if UltEvents is installed.
+"EVENT" is a dynamic type representing either a `UnityEvent` or an `UltEvent` if [UltEvents](https://kybernetik.com.au/ultevents/) is installed.
 
 ## Properties  
 
