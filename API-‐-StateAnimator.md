@@ -2,7 +2,7 @@
 
 A behavior that manages animation states within a StateMachine.  
 
-StateBehavior  
+Inherits from : [`StateBehavior`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-StateBehavior)  
 
 ## Properties  
 
