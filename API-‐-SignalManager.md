@@ -51,11 +51,11 @@ EVENT this[string name]
 ```  
 Retrieves the event associated with the specified signal name.  
 
-Returns : EVENT The event associated with the signal name.  
+Returns : `EVENT` The event associated with the signal name.  
 
 Parameters:  
 
-* [T]string[T] *name* : The name of the signal.  
+* `string` *name* : The name of the signal.  
 
 ---  
 
@@ -64,7 +64,7 @@ SignalNode GetCurrentNode()
 ```  
 Attempts to get a SignalNode from the active state.  
 
-Returns : [T]SignalNode[T] The current signal node.  
+Returns : `SignalNode` The current signal node.  
 
 ---  
 
@@ -73,11 +73,11 @@ bool TryCurrentNode(out SignalNode signalNode)
 ```  
 Attempts to retrieve the current signal node from the active state.  
 
-Returns : [T]bool[T] True if the signal node was found; otherwise, false.  
+Returns : `bool` True if the signal node was found; otherwise, false.  
 
 Parameters:  
 
-* [T]SignalNode[T] *signalNode* : The retrieved signal node, if found.  
+* `SignalNode` *signalNode* : The retrieved signal node, if found.  
 
 ---  
 
@@ -86,11 +86,11 @@ bool FireSignal(Signal signal)
 ```  
 Fires a signal, invoking its associated event or queuing it if necessary.  
 
-Returns : [T]bool[T] True if the signal was successfully fired; otherwise, false.  
+Returns : `bool` True if the signal was successfully fired; otherwise, false.  
 
 Parameters:  
 
-* [T]Signal[T] *signal* : The signal to fire.  
+* `Signal` *signal* : The signal to fire.  
 
 ---  
 
@@ -107,8 +107,3 @@ void Unlock()
 Unlocks the current signal node, allowing signals to be fired.  
 
 ---  
-
-```Csharp  
-internal override void OnUpdate()  
-```  
-Updates the signal manager, processing queued signals if necessary.
