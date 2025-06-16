@@ -7,9 +7,31 @@ Use `StateBehavior` for adding additional functionality.
 
 Inherits from : [`State`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-State)
 
-## Remarks
+<details> <summary>  
 
-[See This Diagram for more information about the Custom Inspector.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Machine-Setup#note-1---state-editor-key)
+## Editor Guide
+
+</summary>
+
+![image](https://github.com/user-attachments/assets/d647231e-ceea-48f3-b39c-f291b08662fb)
+
+1. Script Icon. Click to access the Script file of this `StateMachine` / `State`.
+2. Machine Icon. Click to jump to the `StateMachine` this `State` is found under.
+3. Unbuilt Warning. A warning that appears when the `StateMachine`'s State Tree hasn't been built.
+4. Number of child `State`s under this `StateMachine` / `State`.
+5. Number of `StateBehavior`s attached to this `StateMachine` / `State`.
+6. "Add Child State" button.
+7. (Exclusive to `StateMachine`) "Build Tree" button. Shows whether the Tree of child `State`s has been built for this `StateMachine`. Press to build said Tree. Note that the StateMachine cannot detect when a State has been deleted or moved nor when a new StateBehavior or other script has been added to a State. It is always better to err on the side of caution and hit rebuild whenever finishing up changes.
+8. A section that appears when in play mode.  
+  8a. The Status of this `StateMachine` / `State`.  
+  8b. The currently active child `State` if there exists one.  
+  8c. (Exclusive to `StateMachine`) An arrow denoting, by its length, how many layers of `State`s are active, counting the first layer and the end of the Tree.  
+  8d. (Exclusive to `StateMachine`) The currently active `State` of this `StateMachine` all the way down the Tree.  
+
+
+</details>
+
+
 
 ## Properties
 ```Csharp
