@@ -7,6 +7,10 @@ Use `StateBehavior` for adding additional functionality.
 
 Inherits from : [`State`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-State)
 
+## Remarks
+
+[See This Diagram for more information about the Custom Inspector.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Machine-Setup#note-1---state-editor-key)
+
 ## Properties
 ```Csharp
 bool StatesSetup { public get; internal set; }
