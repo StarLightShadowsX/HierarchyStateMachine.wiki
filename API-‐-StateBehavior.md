@@ -44,7 +44,13 @@ An indirection to access the `StateMachine`'s `Transform` property.
 ```Csharp  
 virtual void OnSetup()
 ```  
-Called during the `StateMachine's` setup process. Override to add custom setup logic. 
+Called during the `StateMachine`'s setup process. Override to add custom setup logic. 
+
+--- 
+```Csharp  
+virtual void Reset()
+```  
+Happens when the `StateBehavior` is created/reset in the editor. Override to add custom reset logic.
 
 --- 
 ```Csharp  
