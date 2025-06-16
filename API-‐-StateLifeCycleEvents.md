@@ -8,6 +8,8 @@ Inherits from : [`StateBehavior`](https://github.com/StarLightShadowsX/Hierarchy
 
 If you want to do anything that has to be set up in the inspector on Setup, Awake, Enter or Exit, or if you want any related objects to automatically appear and disappear when this state is active, this StateBehavior is your ticket.
 
+Compatible with [UltEvents!](https://kybernetik.com.au/ultevents/)
+
 ## Properties  
 
 ```Csharp  
