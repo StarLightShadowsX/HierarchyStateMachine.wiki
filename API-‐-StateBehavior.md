@@ -50,7 +50,9 @@ Called during the `StateMachine`'s setup process. Override to add custom setup l
 ```Csharp  
 virtual void Reset()
 ```  
-Happens when the `StateBehavior` is created/reset in the editor. Override to add custom reset logic.
+Happens when the `StateBehavior` is created/reset in the editor. Override to add custom reset logic. (Remember to call base.Reset())  
+Resets the `StateBehavior` to its default state.  
+Ensures the `State` and `StateMachine` references are properly initialized.  
 
 --- 
 ```Csharp  
@@ -78,6 +80,7 @@ Called when entering this `StateBehavior`'s `State`. Override to add custom logi
 
 Parameters:  
 * `State` *prev* : The previous `State` being left in this transition process. 
+* `bool` *isFinal* : Whether this is the end `State` being entered or if it has children.
 
 --- 
 ```Csharp  
