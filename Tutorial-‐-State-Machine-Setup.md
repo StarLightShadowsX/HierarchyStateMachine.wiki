@@ -31,33 +31,7 @@ Upon creating the `State` it will be automatically registered as a child of the 
 <img src="https://github.com/user-attachments/assets/6910f321-3014-4093-83d6-459bb1f59c20" width="90%"/>
 </details>
 
-
-
-<details> <summary>  
-
-## Note 1 - State Editor Key
-
-</summary>
-
-This Key is the same for `State`s except where specified.
-
-![image](https://github.com/user-attachments/assets/d647231e-ceea-48f3-b39c-f291b08662fb)
-
-1. Script Icon. Click to access the Script file of this `StateMachine` / `State`.
-2. Machine Icon. Click to jump to the `StateMachine` this `State` is found under.
-3. Unbuilt Warning. A warning that appears when the `StateMachine`'s State Tree hasn't been built.
-4. Number of child `State`s under this `StateMachine` / `State`.
-5. Number of `StateBehavior`s attached to this `StateMachine` / `State`.
-6. "Add Child State" button.
-7. (Exclusive to `StateMachine`) "Build Tree" button. Shows whether the Tree of child `State`s has been built for this `StateMachine`. Press to build said Tree. Note that the StateMachine cannot detect when a State has been deleted or moved nor when a new StateBehavior or other script has been added to a State. It is always better to err on the side of caution and hit rebuild whenever finishing up changes.
-8. A section that appears when in play mode.  
-  8a. The Status of this `StateMachine` / `State`.  
-  8b. The currently active child `State` if there exists one.  
-  8c. (Exclusive to `StateMachine`) An arrow denoting, by its length, how many layers of `State`s are active, counting the first layer and the end of the Tree.  
-  8d. (Exclusive to `StateMachine`) The currently active `State` of this `StateMachine` all the way down the Tree.  
-
-
-</details>
+[Read the API page on `StateMachine`s for a guide to the custom Editor.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-State-Machine)
 
 Any further work is meant to be done using `StateBehavior`s.
-To continue reading, see [the Tutorial on `StateBehavior`s.] (ADDLINK)
+To continue reading, see [the Tutorial on `StateBehavior`s.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer)
