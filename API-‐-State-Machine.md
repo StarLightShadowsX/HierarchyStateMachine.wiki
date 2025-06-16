@@ -1,35 +1,74 @@
-Inherits from : `State`
+# `StateMachine`  
+
+The root of the Hierarchical <see cref="StateMachine"/>.  
+This class inherits from `State` to manage `StateBehavior` and relationships, with additional functionality to manage currently active `State`s and enact active functionality.  
+Can be inherited from to cache integral components for large systems.
+Use `StateBehavior` for adding additional functionality.  
+
+Inherits from : `State`  
 
 ## Properties
+```Csharp
+bool StatesSetup { public get; internal set; }
+```
+A serialized marker of whether the `StateMachine`'s Tree has been built.  
 
+---
+```Csharp
+Transform StateHolder { public get; internal set; }
+```
+The empty `Transform` that holds the child `State`s.  
+
+---
 ```Csharp
 bool Active { public get; }
 ```
-Whether this State is active.
+Indicates whether this `StateMachine` is active. Derived from `Behaviour.enabled`.  
 
 ---
 ```Csharp
-string name { public get; }
+State CurrentState { public get; internal set; }
 ```
-The name of this `State` or `StateMachine`. Gotten from the gameObject.
+The currently active end-`State` within this `StateMachine`.  
 
 ---
 ```Csharp
-StateType Type { public get; } => StateType.Machine
+System.Action waitforMachineInit { public get; public set; }
 ```
-The type of `State` this is, either Machine, Group, or End. in this case, Machine.
+A subscribable `System.Action` invoked when the `StateMachine`'s initialization is complete.  
+
+---
+```Csharp
+StateType Type { public get; }
+```
+The type of this `State`, which is `StateType.Machine`.  
 
 ---
 ```Csharp
 int Layer { public get; internal set; }
 ```
-The number of layers down this `State` is.
+The layer index of this `StateMachine`, which should always be -1.
+
+---
+
+
+<details>
+<summary> 
+
+## Inherited Properties
+
+</summary>
+
+```Csharp
+string name { public get; }
+```
+The name of this `State` or `StateMachine`, derived from the GameObject name.  
 
 ---
 ```Csharp
 List<State> Children { public get; internal set; }
 ```
-The list of child `State`s.
+The child `States` of this `State`, if any exist.  
 
 ---
 ```Csharp
@@ -53,65 +92,57 @@ The currently active child `State`, if any exists.
 ```Csharp
 StateMachine Machine { public get; internal set; }
 ```
-The `StateMachine` owning this `State.`
+The `StateMachine` that owns this `State`.
+
+---
+```Csharp
+State Parent { public get; internal set; }
+```
+The parent `State` of this `State`. (Will be the `StateMachine` if highest layer.)
 
 ---
 ```Csharp
 StateBehavior[] Behaviors { public get; internal set; }
 ```
-The `StateBehavior`s attached to this `State` / `StateMachine`.
+The `StateBehavior`s associated with this `State`.
 
 ----
-```Csharp
-bool StatesSetup { public get; internal set; }
-```
-A serialized marker of whether the `StateMachine`'s Tree has been built.
 
-----
-```Csharp
-Transform StateHolder { public get; internal set; }
-```
-The empty Transform for holding all the `State`s.
+</details>
 
----
-
-```Csharp
-State CurrentState { public get; internal set; }
-```
-The currently active end-`State`.
-
----
-```Csharp
-public System.Action waitforMachineInit;
-```
-A subscriabable event that runs when the Machine has finished initializing during gameplay.
-
----
 ## Methods
 
 ```Csharp
-public void Enter()
-```
-Tells the `StateMachine` to begin Transitioning from its current `State` to this `State`.
-
----
-```Csharp
-public State AddChildNode()
-```
-Adds a child `State` below this `State` / `StateMachine`
-
----
-```Csharp
-public void Setup(StateMachine, State, int, bool = false)
+public void Setup(StateMachine, State, int, [bool])
 ```
 Sets up the `State`, its serialized connections, and its `StateBehavior`s
+
+Parameters:
 * `StateMachine machine` : The `StateMachine` that owns this `StateMachine` Tree
 * `State parent` : The parent `State`
 * `int layer` : The layer this `State` will find itself.
 * `bool makeDirty` = false : Whether to make the object dirty in the Editor.
 
+
+
+
+
+---
+```Csharp
+protected virtual void PreSetup()
+```
+Pre-setup logic for the state machine. Override to add custom behavior.  
+
+---
+```Csharp
+protected virtual void OnAwake()
+```
+Logic executed during the Awake phase. Override to add custom behavior.  
+
 ---
 ```Csharp
 public void Build()
 ```
-Builds the `StateMachine`.
+Builds the state machine by setting up its states.  
+
+---
