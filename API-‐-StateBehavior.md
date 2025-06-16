@@ -1,75 +1,75 @@
-\# StateBehavior  
+# StateBehavior  
 
-Behavior Scripts attached to a State. Inherit from this to create functionality.  
+Behavior Scripts attached to a State. Inherit from this to create functionality.  
 
-State  
+State  
 
-\## Properties  
+## Properties  
 
-\`\`\`Csharp    
-StateMachine Machine { public get; internal set; }    
-\`\`\`    
-The \`StateMachine\` owning this behavior. Likely the most important field you'll be referencing a lot.  
+```Csharp  
+StateMachine Machine { public get; internal set; }  
+```  
+The `StateMachine` owning this behavior. Likely the most important field you'll be referencing a lot.  
 
-\---  
+---  
 
-\`\`\`Csharp    
-State State { public get; internal set; }    
-\`\`\`    
-The current \`State\`. Useful for referencing this SubObject.  
+```Csharp  
+State State { public get; internal set; }  
+```  
+The current `State`. Useful for referencing this SubObject.  
 
-\---  
+---  
 
-\`\`\`Csharp    
-GameObject gameObject { public get; }    
-\`\`\`    
-An indirection to access the \`StateMachine\`'s \`GameObject\` property.  
+```Csharp  
+GameObject gameObject { public get; }  
+```  
+An indirection to access the `StateMachine`'s `GameObject` property.  
 
-\---  
+---  
 
-\`\`\`Csharp    
-Transform transform { public get; }    
-\`\`\`    
-An indirection to access the \`StateMachine\`'s \`Transform\` property.  
+```Csharp  
+Transform transform { public get; }  
+```  
+An indirection to access the `StateMachine`'s `Transform` property.  
 
-\---
+---
 
-\## Methods  
+## Methods  
 
-\`\`\`Csharp    
-void Setup(State state, bool makeDirty = false)    
-\`\`\`    
-Sets up the \`StateBehavior\` and its serialized references with the specified \`State\` and marks it dirty if required.  
-
-Parameters:    
-\* \*\*State\*\* \*state\* : The State to associate with this behavior.    
-\* \*\*bool\*\* \*makeDirty\* : Whether to mark the behavior as dirty in the editor.  
-
-\---  
-
-\`\`\`Csharp    
-C GetComponentFromMachine\<C>() where C : Component  
-\`\`\`    
-Retrieves a \`Component\` from the associated \`StateMachine\`.  
-
-Parameters:   
-\* \*\*Type\*\* \*C\* : The type of Component to retrieve.  
-\* \*\*C\*\* \*result\* : The type of Component to retrieve.  
-
-\---  
-
-\`\`\`Csharp    
-bool TryGetComponentFromMachine\<C>(out C result) where C : Component    
-\`\`\`    
-Attempts to retrieve a \`Component\` from the associated \`StateMachine\`.  
+```Csharp  
+void Setup(State state, bool makeDirty = false)  
+```  
+Sets up the `StateBehavior` and its serialized references with the specified `State` and marks it dirty if required.  
 
 Parameters:  
-\* \*\*Type\*\* \*C\* : The type of Component to retrieve.  
-\* \*\*C\*\* \*result\* : The retrieved Component, if found.  
+* **State** *state* : The State to associate with this behavior.  
+* **bool** *makeDirty* : Whether to mark the behavior as dirty in the editor.  
 
-\---  
+---  
 
-\`\`\`Csharp    
-operator bool()    
-\`\`\`    
-Gets whether \`StateMachineH.State\` is currently active.
+```Csharp  
+C GetComponentFromMachine<C>() where C : Component
+```  
+Retrieves a `Component` from the associated `StateMachine`.  
+
+Parameters: 
+* **Type** *C* : The type of Component to retrieve.
+* **C** *result* : The type of Component to retrieve.  
+
+---  
+
+```Csharp  
+bool TryGetComponentFromMachine<C>(out C result) where C : Component  
+```  
+Attempts to retrieve a `Component` from the associated `StateMachine`.  
+
+Parameters:
+* **Type** *C* : The type of Component to retrieve.
+* **C** *result* : The retrieved Component, if found.  
+
+---  
+
+```Csharp  
+operator bool()  
+```  
+Gets whether `StateMachineH.State` is currently active. 
