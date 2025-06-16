@@ -87,7 +87,7 @@ Tells the `StateMachine` to begin Transitioning from its current `State` to this
 public State AddChildNode()
 ```
 Adds a child `State` below this `State` / `StateMachine`
-* `returns` : The newly created child state.
+* **Returns** `State` : The newly created child state.
 
 ---
 ```Csharp
@@ -96,7 +96,7 @@ public void Setup(StateMachine, State, int, [bool])
 Sets up the `State`, its serialized connections, and its `StateBehavior`s
 
 Parameters:
-* `StateMachine machine` : The `StateMachine` that owns this `StateMachine` Tree
-* `State parent` : The parent `State`
-* `int layer` : The layer this `State` will find itself.
-* `bool makeDirty` = false : Whether to make the object dirty in the Editor.
+* `StateMachine` *machine* : The `StateMachine` that owns this `StateMachine` Tree
+* `State` *parent* : The parent `State`
+* `int` *layer* : The layer this `State` will find itself.
+* `bool` *makeDirty* = false : Whether to make the object dirty in the Editor.
