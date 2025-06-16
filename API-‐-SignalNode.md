@@ -6,6 +6,8 @@ Inherits from : [`StateBehavior`](https://github.com/StarLightShadowsX/Hierarchy
 
 ## Remarks
 
+[See Tutorial - Signals for more complete information](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-Signals)
+
 "EVENT" is a dynamic type representing either a `UnityEvent` or an `UltEvent` if [UltEvents](https://kybernetik.com.au/ultevents/) is installed.
 
 ## Properties  
