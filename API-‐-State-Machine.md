@@ -5,7 +5,7 @@ This class inherits from `State` to manage `StateBehavior` and relationships, wi
 Can be inherited from to cache integral components for large systems.
 Use `StateBehavior` for adding additional functionality.  
 
-Inherits from : [`State`] (LINK HERE)
+Inherits from : [`State`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-State)
 
 ## Properties
 ```Csharp
