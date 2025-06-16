@@ -51,7 +51,7 @@ EVENT this[string name]
 ```  
 Retrieves the event associated with the specified signal name.  
 
-Returns : `EVENT` The event associated with the signal name.  
+Returns `EVENT` : The event associated with the signal name.  
 
 Parameters:  
 
@@ -64,7 +64,7 @@ SignalNode GetCurrentNode()
 ```  
 Attempts to get a SignalNode from the active state.  
 
-Returns : `SignalNode` The current signal node.  
+Returns `SignalNode` : The current signal node.  
 
 ---  
 
@@ -73,7 +73,7 @@ bool TryCurrentNode(out SignalNode signalNode)
 ```  
 Attempts to retrieve the current signal node from the active state.  
 
-Returns : `bool` True if the signal node was found; otherwise, false.  
+Returns `bool` : True if the signal node was found; otherwise, false.  
 
 Parameters:  
 
@@ -86,7 +86,7 @@ bool FireSignal(Signal signal)
 ```  
 Fires a signal, invoking its associated event or queuing it if necessary.  
 
-Returns : `bool` True if the signal was successfully fired; otherwise, false.  
+Returns `bool` : True if the signal was successfully fired; otherwise, false.  
 
 Parameters:  
 
