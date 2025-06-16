@@ -5,7 +5,7 @@ This class inherits from `State` to manage `StateBehavior` and relationships, wi
 Can be inherited from to cache integral components for large systems.
 Use `StateBehavior` for adding additional functionality.  
 
-Inherits from : `State`  
+Inherits from : [`State`] (LINK HERE)
 
 ## Properties
 ```Csharp
@@ -118,10 +118,10 @@ Sets up the state machine and its child states.
 
 Parameters:  
 
-* **StateMachine** *machine* : The owning StateMachine.  
-* **State** *parent* : The parent State.  
-* **int** *layer* : The layer index of this State.  
-* **bool** *makeDirty* : Whether to mark the state machine as dirty in the editor.  
+* `StateMachine` *machine* : The owning StateMachine.  
+* `State` *parent* : The parent State.  
+* `int` *layer* : The layer index of this State.  
+* `bool` *makeDirty* : Whether to mark the state machine as dirty in the editor.  
 
 ---  
 ```Csharp  
