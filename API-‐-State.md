@@ -1,5 +1,10 @@
 # `State`
 
+A state within a Hierarchical `StateMachine`.  
+This class provides functionality for managing state behaviors, relations within a `StateMachine` Tree, and action callbacks.  
+The `StateMachine` inherits from this class, allowing it to function as a root state with additional capabilities.  
+Use `StateBehavior` for adding functionality.  
+
 Inherits from : `MonoBehaviour`
 
 ## Properties
