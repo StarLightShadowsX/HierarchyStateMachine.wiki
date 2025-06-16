@@ -7,9 +7,25 @@ Use `StateBehavior` for adding functionality.
 
 Inherits from : `MonoBehaviour`
 
-## Remarks
+<details> <summary>  
 
-[See This Diagram for more information about the Custom Inspector.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Machine-Setup#note-1---state-editor-key)
+## Editor Guide
+
+</summary>
+
+![image](https://github.com/user-attachments/assets/322051d8-ece0-42ca-a3a7-0672a8f5746f)
+
+1. Script Icon. Click to access the Script file of this `StateMachine` / `State`.
+2. Machine Icon. Click to jump to the `StateMachine` this `State` is found under.
+3. Unbuilt Warning. A warning that appears when the `StateMachine`'s State Tree hasn't been built.
+4. Number of child `State`s under this `StateMachine` / `State`.
+5. Number of `StateBehavior`s attached to this `StateMachine` / `State`.
+6. "Add Child State" button.
+7. A section that appears when in play mode.  
+  7a. The Status of this `StateMachine` / `State`.  
+  7b. The currently active child `State` if there exists one.
+
+</details>
 
 ## Properties
 
