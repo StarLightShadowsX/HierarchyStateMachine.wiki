@@ -2,7 +2,7 @@
 
 Behavior Scripts attached to a State. Inherit from this to create functionality.  
 
-State  
+Inherits from : `MonoBehaviour`
 
 ## Properties  
 
