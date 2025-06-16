@@ -1,12 +1,12 @@
 The Hierarchy State Machine, (or HSM for short,) centers around two scripts and an abstract script type. (Click to access the entry in the Class Guide / Usage API)
 
-* [`StateMachine`] (ADDLINK)  
+* [`StateMachine`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-State-Machine)  
 A script attached to the root of an entity that manages the entity's current `State` among a tree built using a hierarchy of child `GameObject`s, calling functionality callbacks on the currently active `State` and its `StateBehaviors`
 
-* [`State`] (ADDLINK)  
+* [`State`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-State)  
 A script attached to the child `GameObject`s of a `StateMachine`. The currently selected active `State` in a `StateMachine` will receive callbacks from the `StateMachine` and pass them along to any `StateBehavior`s attached to the object. Can hold child `State`s.
 
-* [`StateBehavior`] (ADDLINK)  
+* [`StateBehavior`](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-StateBehavior)  
 A script attached alongside a State or StateMachine to enact functionality when that `StateMachine` / `State` is active.
 
 
