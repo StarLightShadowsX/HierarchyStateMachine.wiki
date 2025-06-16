@@ -3,6 +3,8 @@
 **HierarchyStateMachine** is a Unity package that provides a state machine solution that is modular, scalable, and doesn't require every state to be coded in its entirety, using child Game Objects as the different states in a hierarchical tree.
 
 This Wiki is the documentation for this package, on it you can find.
-* [Installation Guide] (ADDLINKHERE)
-* [Basic Use Tutorial] (ADDLINKHERE)
-* [Class Guide / Usage API] (ADDLINKHERE)
+* [Installation Guide](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Installation-Tutorial)
+* [State Machine Setup](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer)
+* [State Behavior Primer](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer)
+* [Signals Tutorial](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-Signals)
+* [Class Guide / Usage API](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-Index)
