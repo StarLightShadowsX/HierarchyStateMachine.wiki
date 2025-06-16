@@ -4,6 +4,10 @@ Behavior Scripts attached to a State. Inherit from this to create functionality.
 
 Inherits from : `MonoBehaviour`
 
+## Remarks
+
+[See `StateBehavior` Primer Tutorial for more information.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer)
+
 ## Properties  
 
 ```Csharp  
