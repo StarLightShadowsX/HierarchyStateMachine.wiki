@@ -110,39 +110,44 @@ The `StateBehavior`s associated with this `State`.
 
 </details>
 
-## Methods
+## Methods  
+```Csharp  
+void Setup(StateMachine machine, State parent, int layer, bool makeDirty = false)  
+```  
+Sets up the state machine and its child states.  
 
-```Csharp
-public void Setup(StateMachine, State, int, [bool])
-```
-Sets up the `State`, its serialized connections, and its `StateBehavior`s
+Parameters:  
 
-Parameters:
-* `StateMachine machine` : The `StateMachine` that owns this `StateMachine` Tree
-* `State parent` : The parent `State`
-* `int layer` : The layer this `State` will find itself.
-* `bool makeDirty` = false : Whether to make the object dirty in the Editor.
+* **StateMachine** *machine* : The owning StateMachine.  
+* **State** *parent* : The parent State.  
+* **int** *layer* : The layer index of this State.  
+* **bool** *makeDirty* : Whether to mark the state machine as dirty in the editor.  
 
-
-
-
-
----
-```Csharp
-protected virtual void PreSetup()
-```
-Pre-setup logic for the state machine. Override to add custom behavior.  
-
----
-```Csharp
-protected virtual void OnAwake()
-```
-Logic executed during the Awake phase. Override to add custom behavior.  
-
----
-```Csharp
-public void Build()
-```
+---  
+```Csharp  
+void Build()  
+```  
 Builds the state machine by setting up its states.  
 
----
+---  
+
+```Csharp  
+void MarkDirty()  
+```  
+Marks the state machine as dirty, requiring a rebuild.  
+
+---  
+
+```Csharp  
+protected virtual void PreSetup()  
+```  
+Pre-setup logic for the state machine. Override to add custom behavior.  
+
+---  
+
+```Csharp  
+protected virtual void OnAwake()  
+```  
+Logic executed during the Awake phase. Override to add custom behavior.  
+
+---  
