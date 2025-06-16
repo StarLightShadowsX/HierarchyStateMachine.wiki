@@ -1,91 +1,92 @@
+Inherits from : `MonoBehaviour`
 
 ## Properties
 
-<details> <summary>Active</summary>
-
 ```Csharp
-public virtual bool Active { get; internal set; }
+bool Active { public get; internal set; }
 ```
 Whether this State is active.
-</details>
 
-<details> <summary>name</summary>
-
+---
 ```Csharp
-public new string name => gameObject.name;
+string name { public get; }
 ```
 The name of this `State` or `StateMachine`. Gotten from the gameObject.
-</details>
 
-<details> <summary>Type</summary>
-
+---
 ```Csharp
-public virtual StateType Type {get;}
+StateType Type { public get; }
 ```
 The type of `State` this is, either `StateMachine`, Group, or End.
-</details>
 
-<details> <summary>Layer</summary>
-
+---
 ```Csharp
-public int Layer { get; internal set; }
+int Layer { public get; internal set; }
 ```
-The number off layers down this `State` is.
-</details>
+The number of layers down this `State` is.
 
-
-<details> <summary>Children</summary>
-
+---
 ```Csharp
-public List<State> Children { get; internal set; }
+List<State> Children { public get; internal set; }
 ```
 The list of child `State`s.
-</details>
 
-<details> <summary>ChildCount</summary>
-
+---
 ```Csharp
-public int ChildCount { get; internal set; }
+int ChildCount { public get; internal set; }
 ```
 The number of child `State`s.
-</details>
 
-<details> <summary>HasChildren</summary>
-
+---
 ```Csharp
-public virtual bool HasChildren {get;}
+virtual bool HasChildren { public get;}
 ```
 Whether this `State` or `StateMachine` has child `State`s.
-</details>
 
-<details> <summary>CurrentChild</summary>
-
+---
 ```Csharp
-public State CurrentChild { get; internal set; }
+State CurrentChild { public get; internal set; }
 ```
 The currently active child `State`, if any exists.
-</details>
 
-<details> <summary>Machine</summary>
-
+---
 ```Csharp
-public StateMachine Machine { get; internal set; }
+StateMachine Machine { public get; internal set; }
 ```
 The `StateMachine` owning this `State.`
-</details>
 
-<details> <summary>Parent</summary>
-
+---
 ```Csharp
-public State Parent { get; internal set; }
+State Parent { public get; internal set; }
 ```
 The Parent `State` / `StateMachine`
-</details>
 
-<details> <summary>Behaviors</summary>
-
+---
 ```Csharp
-public StateBehavior[] Behaviors { get; internal set; }
+StateBehavior[] Behaviors { public get; internal set; }
 ```
 The `StateBehavior`s attached to this `State` / `StateMachine`.
-</details>
+
+----
+## Methods
+
+```Csharp
+public void Enter()
+```
+Tells the `StateMachine` to begin Transitioning from its current `State` to this `State`.
+
+---
+```Csharp
+public State AddChildNode()
+```
+Adds a child `State` below this `State` / `StateMachine`
+
+---
+```Csharp
+public void Setup(StateMachine, State, int, bool = false)
+```
+Sets up the `State`, its serialized connections, and its `StateBehavior`s
+* `StateMachine machine` : The `StateMachine` that owns this `StateMachine` Tree
+* `State parent` : The parent `State`
+* `int layer` : The layer this `State` will find itself.
+* `bool makeDirty` = false : Whether to make the object dirty in the Editor.
