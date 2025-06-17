@@ -42,3 +42,13 @@ If a `SignalManager` supports `Signal` queueing, eligible `Signal`s are placed i
 1. `queueSignals` : Whether or not this `SignalManager` supports `Signal` queueing.
 2. A visual list of `Signal`s currently in the queue.
 3. A visual timer of how much time is left on the current `Signal` in the queue.
+
+## Remarks.
+
+A few useful places for `Signal`s include...
+
+* Sending a Signal out when the player lands on the ground.
+* Sending different Signals for different button presses relating to an attack combo system.
+* Sending a signal when an enemy catches the player in their line of sight.
+
+And more.
