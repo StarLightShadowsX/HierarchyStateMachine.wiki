@@ -23,4 +23,4 @@ Paste in the Github URL.
 
 And now you're done! Enjoy the package.
 
-[Step 4 : Continue to Basic Use Tutorial] (ADDLINKHERE)
+### [Step 4 : Continue to Basic Use Tutorial](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Machine-Setup)
