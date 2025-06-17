@@ -50,9 +50,9 @@ We will analyze what these behaviors do in a second, but to see them in action..
 
 _Now you can press play and try out your new player character!_
 
-<img src="https://github.com/user-attachments/assets/2a02cae6-2d6e-48f3-827e-b29a732c779e" width="75%"/> 
+<img src="https://github.com/user-attachments/assets/582aa528-7737-4f3f-871d-1de110ed80a8" width="75%"/> 
 
-## Analysis
+# Analysis
 
 So adding existing StateBehaviors is good. Useful info for gameplay designers and other non-programmers who may be working with `StateMachine`s, but the functionality needs to be created by someone. For help with that, we're going to quickly analyze the 2 scripts added to the 2 `State`s. (Not the `MachineRigidBody`, that would take all day.)
 
@@ -75,7 +75,7 @@ protected override void OnExit(State next)
 
 Both example scripts contain a serialized reference to the `MachineRigidBody` that is obtained in `OnSetup()`. It's worth noting that while OnSetup() can happen during gameplay if the `StateMachine` was not labeled as built, ideally, this is a method that would occur in the editor, so keep that in mind to ensure your code is editor-safe.
 
-The `MachineRigidBody` is obtained using the method `GetComponentFromMachine<>()`, which works the same as GetComponent<>() but targets the actual root object instead of the individual `State`. Unlike other properties provided by the `StateBehavior` class, this was given a separate name as getting components attached to the same `State` is also very common. `TryGetComponentFromMachine(out)` also exists and functions exactly like `TryGetComponent(out)`
+The `MachineRigidBody` is obtained using the method `GetComponentFromMachine`, which works the same as `GetComponent` but targets the actual root object instead of the individual `State`. Unlike other properties provided by the `StateBehavior` class, this was given a separate name as getting components attached to the same `State` is also very common. `TryGetComponentFromMachine` also exists and functions exactly like `TryGetComponent`
 
 The `MachineRigidBody`, to give a brief overview, is a complex class that interfaces with Unity's RigidBody component to move the Object in a highly controllable fashion.
 
@@ -92,7 +92,7 @@ This is another common practice in HSM use. While theoretically the `Enter()` me
 
 On line 20 the method `Jump()` is defined, and one of the functions that function calls is indeed `Enter()`, on the `State` that this `StateBehavior` is attached too, however other logic, meant to happen when the player jumps, happens here, notably logic that uses parameters from this script, allowing all responsibility for jumping/upward movement to be fall on this *"Jumping"* state, as it logically should.
 
-At the end of this `Jump()` method, it subscribes on of the class's methods, `Land()` to an event provided by the `MachineRigidBody` that is called whenever it lands on the ground. This is a pure-code way of ensuring that it is this `StateBehavior`s job to handle landing, allowing it to automatically transition back to the *"Ground"* state upon which.
+At the end of this `Jump()` method, it subscribes one of the class's methods, `Land()`, to an event provided by the `MachineRigidBody` that is called whenever it lands on the ground. This is a pure-code way of ensuring that it is this `StateBehavior`s job to handle landing, allowing it to automatically transition back to the *"Ground"* state upon which.
 
 ***
 
