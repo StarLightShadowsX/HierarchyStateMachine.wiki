@@ -44,7 +44,7 @@ A StateMachine and a State can both hold States below them on the hierarchy. 3 t
 
 States with children cannot be active on their own, forcing one of their children, either chosen or defaulting to the first, to be active. On top of tracking the currently selected child, (as inherited from State,) a StateMachine tracks the active `End` State selected furthest down the tree.
 
-When an `End` State is active, all relevant functionality callbacks are called for StateBehaviors on that State, as well as all of the Group States above it. They are called in order from highest to lowest, root to branch.
+When an `End` State is active, [all relevant functionality callbacks](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer#analysis) are called for StateBehaviors on that State, as well as all of the Group States above it. They are called in order from highest to lowest, root to branch.
 
 <details> <summary> Diagram </summary>
 <img src="https://github.com/user-attachments/assets/1bb905ab-9489-4958-ab80-af946084a3c5" width="60%"/>
