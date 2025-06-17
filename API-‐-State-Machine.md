@@ -177,3 +177,12 @@ protected virtual void OnAwake()
 Logic executed during the Awake phase. Override to add custom behavior.  
 
 ---  
+```Csharp  
+bool SendSignal(Signal signal)
+```  
+Sends a `Signal` through the `SignalManager` if it exists. 
+
+Parameters:  
+
+* `Signal` *signal* : The input signal. Accepts just a string.
+---  
