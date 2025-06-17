@@ -6,7 +6,7 @@ Inherits from : [`StateBehavior`](https://github.com/StarLightShadowsX/Hierarchy
 
 ## Remarks
 
-Attach a `StatePhysicsCaller` to the `StatMachine` and it will send out messages to all behaviors implementing the `IStateBehaviorPhysicsCollision` or `IStateBehaviorPhysicsTrigger` interfaces whenever a collision or trigger event happens.
+Attach a StatePhysicsCaller to the StateMachine and it will send out messages to all behaviors implementing the `IStateBehaviorPhysicsCollision` or `IStateBehaviorPhysicsTrigger` interfaces whenever a collision or trigger event happens.
 
 2D versions also exist.
 
