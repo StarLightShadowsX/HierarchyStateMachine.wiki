@@ -16,11 +16,12 @@ A script attached alongside a State or StateMachine to enact functionality when 
 <img src="https://github.com/user-attachments/assets/e73c8e60-d7aa-4a37-b7e0-8b98e801f73b" width="90%"/>
 </details>
 
-Select an entity object in the scene, click the "Add Component" button in the inspector, search "State Machine," click the option with a blue rectangular icon. **(Unity's built in Visual Scripting State Machine will appear first, do not click on it. Click on the item with the icon below.)**
+Select an entity object in the scene, click the "Add Component" button in the inspector, search "State Machine," click the option with a blue rectangular icon. 
 
+**(Unity's built in Visual Scripting State Machine will appear first, do not click on it. Click on the item with the icon below.)**  
 <img src="https://github.com/user-attachments/assets/ea874d6f-4664-4041-beb6-64340469a684" width="5%"/>  
 
-Do note that when a StateMachine is added to an object, (when `Reset()` is run), an empty "*States*" child is added to the object to allow the Machine's States to be hidden when not being interacted with. 
+Do note that when a StateMachine is added to an object, an empty "*States*" child is added to allow all the States to be grouped and hidden.
 
 ## Step 2 : Add a `State`.
 
