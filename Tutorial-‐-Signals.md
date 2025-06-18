@@ -12,7 +12,7 @@ A (simplified) step-by-step order of what a Signal does is as follows.
 
 "Signal Results" are not a type of their own, but are instead a dynamic reference to either a `UnityEvent` or an `UltEvent` if [UltEvents](https://kybernetik.com.au/ultevents/) is installed. These events can do many things when set up in the inspector, including most things you would need for a StateMachine.
 
-## Signals
+## Signal `(struct)`
 
 A Signal can be passed in just as a simple string value, but it is a struct containing 4 values. (With an equal constructor.)
 
