@@ -13,7 +13,7 @@ Inherits from : `MonoBehaviour`
 
 </summary>
 
-![image](https://github.com/user-attachments/assets/322051d8-ece0-42ca-a3a7-0672a8f5746f)
+![image](https://github.com/user-attachments/assets/620b0e7a-d2e0-4b09-8389-0ffda678de4f)
 
 1. Script Icon. Click to access the Script file of this StateMachine / State.
 2. Machine Icon. Click to jump to the StateMachine this State is found under.
