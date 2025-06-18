@@ -29,7 +29,9 @@ Do note that when a StateMachine is added to an object, an empty "*States*" chil
 <img src="https://github.com/user-attachments/assets/6910f321-3014-4093-83d6-459bb1f59c20" width="90%"/>
 </details>
 
-It is not recommended that you add new States manually. Rather, a handy editor for both StateMachines and States are provided which among many things includes a blue "+" button ![image](https://github.com/user-attachments/assets/bddf0929-00e4-43d6-8ec9-50a60fae27b9) with which you can add a new child State to whichever StateMachine or State you have selected.
+Press the blue "+" Button provided on the State or State Machine. ![image](https://github.com/user-attachments/assets/bddf0929-00e4-43d6-8ec9-50a60fae27b9)
+
+It is not recommended that you add new States manually for reasons explained later, but this button provided by the editor will instantly add a child State to the State or StateMachine that is selected.
 
 Upon creating the State it will be automatically registered as a child of the State or StateMachine selected, and the editor will automatically prompt a name for the State.
 
