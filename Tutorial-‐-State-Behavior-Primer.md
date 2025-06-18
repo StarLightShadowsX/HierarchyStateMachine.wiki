@@ -87,7 +87,7 @@ In `OnFixedUpdate` in SampleGroundedMovement, player input is taken in to influe
 Since getting player input in `FixedUpdate` only works for continuous button holding, `OnUpdate()` is included in SampleGroundedMovement to poll for the Spacebar being pressed. Multiple interesting things happen here when this is done.
 
 * The player's `position` is logged.  
-StateBehaviors automatically include useful properties to access the same things a MonoBehavior would often access, but indirected to target the actual root object instead of the individual State. Here the `transform` property is used to access the player's current position. `gameObject` has the same functionality.
+StateBehaviors similar properties to MonoBehaviours for accessing the GameObject and Transform the script is attached to, but overridden to get them from the actual root object instead of the individual State. Here the `transform` property is used to access the player's current position. `gameObject` has the same functionality.
 * The *"Jumping"* state's `Jump()` method is run.  
 This is another common practice in StateMachine use. While theoretically the `Enter()` method could be used to enter the *"Jumping"* state, often-times certain StateBehaviors will have custom logic, potentially including input parameters, that is meant to happen when a state is entered. Let's look at the other script.
 
