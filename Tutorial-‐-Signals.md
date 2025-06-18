@@ -16,12 +16,12 @@ A (simplified) step-by-step order of what a Signal does is as follows.
 
 A Signal can be passed in just as a simple string value, but it is a struct containing 4 values. (With an equal constructor.)
 
-* `string` *"name"* : The identifier of the Signal, compared to a SignalManager or SignalNode's dictionaries.
+* `string` *"name"* : The identifier of the Signal, compared to a SignalManager or SignalNode's dictionaries, the only parameter without a default.
 * `float` *"queueTime"* = 0.5 : The time the Signal should remain in the queue. 0 means it will not be queued.
 * `bool` *"ignoreLock"* = false : A value indicating whether the Signal should ignore `Locked` conditions.
 * `bool` *"allowDuplicates"* = false : A value indicating whether duplicate Signals are allowed among the queue.
 
-A Signal can be implicitly cast to and from a `string`, with the latter 3 values being set to their defaults when cast from a `string` to a Signal.
+A Signal can be implicitly cast to and from a string, with the latter 3 values being set to their defaults when cast from a string to a Signal.
 
 If a SignalManager supports Signal queueing, eligible Signals are placed into a queue whenever no usable results are found. They then stay in the queue for the amount of time dictated by the Signal's `queueTime` value, before the Signal attempts to be fired again, then the process repeats regardless of if its successful.
 
