@@ -12,7 +12,7 @@ The hierarchy of States chooses when functionality happens for the entity while 
 
 Go to the Project window, go to `Packages/Hierarchical State Machine/Runtime/Samples`
 
-Copy the SampleScene and paste it somewhere in the project to open the Sample Scene.
+Copy the SampleScene and paste it somewhere in the project under the `Assets` folder, then open the Sample Scene.
 
 ## Step 2 - Add Behaviours
 
