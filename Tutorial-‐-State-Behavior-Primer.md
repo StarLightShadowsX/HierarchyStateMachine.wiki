@@ -95,7 +95,7 @@ This is another common practice in StateMachine use. While theoretically the `En
 
 On line 20 the method `Jump()` is defined, and one of the functions that function calls is indeed `Enter()`, on the State that this StateBehavior is attached too, however other logic, meant to happen when the player jumps, happens here, notably logic that uses parameters from this script, allowing all responsibility for jumping/upward movement to fall on this *"Jumping"* state, as it logically should.
 
-At the end of this `Jump()` method, it subscribes one of the class's methods, `Land()`, to an event provided by the MachineRigidBody that is called whenever it lands on the ground. This is a pure-code way of ensuring that it is this StateBehaviors job to handle landing, allowing it to automatically transition back to the *"Ground"* state upon doing so. *(Functionality like this is often done with the "Signal" system.)*
+At the end of this `Jump()` method, it subscribes one of the class's methods, `Land()`, to an event provided by the MachineRigidBody that is called whenever it lands on the ground. This is a pure-code way of ensuring that it is this StateBehavior's job to handle landing, allowing it to automatically transition back to the *"Ground"* state upon doing so. *(Functionality like this is often done with the "Signal" system.)*
 
 ***
 
