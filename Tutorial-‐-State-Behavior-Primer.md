@@ -4,6 +4,8 @@ The hierarchy of States chooses when functionality happens for the entity while 
 
 2 Sample StateBehaviors and a SampleScene have been provided in the package to demonstrate the general workflow.
 
+If you want to skip to an explanation for how StateBehaviors work, [skip below to the Analysis section.](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-State-Behavior-Primer#analysis)
+
 ## Step 1 - Open the Scene
 
 <details> <summary> See Gif </summary>
