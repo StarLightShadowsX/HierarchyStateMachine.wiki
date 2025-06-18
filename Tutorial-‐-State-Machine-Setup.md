@@ -65,17 +65,17 @@ If the target is a `Group` State, with any children, it will automatically conti
 
 ## Note - Tree building
 
-In order for a StateMachine to function, all the connections between it and its child states have to be connected. 
+In order for a StateMachine to function, all the connections between it and its child states have to be established. 
 
 Some actions, like the creation of a State, will automatically set up **some** of these connections, but if a StateMachine is not labeled as "built", a process will run when the StateMachine is loaded to automatically build it, running through every State and setting up the connections. 
 
-This is a costly operation to have happen during gameplay, especially if many StateMachines, attached to many entities, are present, so it is possible and encouraged to build the tree in the editor.
+This is a costly operation to occur during gameplay, especially if many StateMachines, attached to numerous entities, are present. Therefore, it is possible and encouraged to build the tree in the editor.
 
-This is done via a large button provided on the StateMachine's custom inspector which displays via its text and color whether the tree is built or not.
+This is done via a large button provided on the StateMachine's custom inspector, which displays via its text and color whether the tree is built or not.
 
-Keep in mind that many operations, such as moving States, removing States, or removing StateBehaviors, will not update those existing connections nor notifiy the StateMachine that its tree is invalid. This means that it's always best practice to rebuild the tree after particularly large changes.
+Keep in mind that many operations, such as moving States, removing States, or removing StateBehaviors, will not update those existing connections nor notify the StateMachine that its tree is invalid. This means that it's always best practice to rebuild the tree after particularly large changes.
 
-Improvements are planned to make this more user friendly.
+Improvements are planned to make this more user-friendly.
 
 
 ## Further Reading
