@@ -89,13 +89,13 @@ Since getting player input in `FixedUpdate` only works for continuous button hol
 * The player's `position` is logged.  
 StateBehaviors automatically include useful properties to access the same things a MonoBehavior would often access, but indirected to target the actual root object instead of the individual State. Here the `transform` property is used to access the player's current position. `gameObject` has the same functionality.
 * The *"Jumping"* state's `Jump()` method is run.  
-This is another common practice in HSM use. While theoretically the `Enter()` method could be used to enter the *"Jumping"* state, often-times certain StateBehaviors will have custom logic, potentially including input parameters, that is meant to happen when a state is entered. Let's look at the other script.
+This is another common practice in StateMachine use. While theoretically the `Enter()` method could be used to enter the *"Jumping"* state, often-times certain StateBehaviors will have custom logic, potentially including input parameters, that is meant to happen when a state is entered. Let's look at the other script.
 
 [SampleAirMovement.cs](https://github.com/StarLightShadowsX/HierarchyStateMachine/blob/main/Runtime/Samples/SampleAirMovement.cs)
 
-On line 20 the method `Jump()` is defined, and one of the functions that function calls is indeed `Enter()`, on the State that this StateBehavior is attached too, however other logic, meant to happen when the player jumps, happens here, notably logic that uses parameters from this script, allowing all responsibility for jumping/upward movement to be fall on this *"Jumping"* state, as it logically should.
+On line 20 the method `Jump()` is defined, and one of the functions that function calls is indeed `Enter()`, on the State that this StateBehavior is attached too, however other logic, meant to happen when the player jumps, happens here, notably logic that uses parameters from this script, allowing all responsibility for jumping/upward movement to fall on this *"Jumping"* state, as it logically should.
 
-At the end of this `Jump()` method, it subscribes one of the class's methods, `Land()`, to an event provided by the MachineRigidBody that is called whenever it lands on the ground. This is a pure-code way of ensuring that it is this StateBehaviors job to handle landing, allowing it to automatically transition back to the *"Ground"* state upon which. *(Functionality like this is often done with the "Signal" system.)*
+At the end of this `Jump()` method, it subscribes one of the class's methods, `Land()`, to an event provided by the MachineRigidBody that is called whenever it lands on the ground. This is a pure-code way of ensuring that it is this StateBehaviors job to handle landing, allowing it to automatically transition back to the *"Ground"* state upon doing so. *(Functionality like this is often done with the "Signal" system.)*
 
 ***
 
