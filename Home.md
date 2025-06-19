@@ -15,3 +15,4 @@ For programmers who need to program behaviors for a State Machine, read more clo
 *   [Tutorial 4 - Signals](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/Tutorial-%E2%80%90-Signals)
 *   [Class Guide / Usage API](https://github.com/StarLightShadowsX/HierarchyStateMachine/wiki/API-%E2%80%90-Index)
 
+Close the _"pages"_ sidebar and use the custom one for quick navigation across the wiki from any page in it.
