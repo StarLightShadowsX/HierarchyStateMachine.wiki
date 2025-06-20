@@ -16,7 +16,7 @@ Go to the Project window, go to `Packages/Hierarchical State Machine/Runtime/Sam
 
 Copy the SampleScene and paste it somewhere in the project under the `Assets` folder, then open the Sample Scene.
 
-## Step 2 - Add Behaviours
+## Step 2 - Add Machine Behavior
 
 <details> <summary> See Gif </summary>
 <img src="https://github.com/user-attachments/assets/252b2428-e115-46f3-95a0-a525786c7518" width="80%"/> 
@@ -28,6 +28,8 @@ Add the sample script `MachineRigidBody` to the StateMachine by pressing the ins
 
 This is a quite complex sample behavior that interacts with a Rigidbody to move the player. 
 
+## Step 3 - Add State Behaviours
+
 <details> <summary> See Gif </summary>
 <img src="https://github.com/user-attachments/assets/a1df2449-4fe4-45db-b16c-92103d211219" width="80%"/> 
 </details>
@@ -36,7 +38,7 @@ Now navigate to the child States of the StateMachine, *"Ground"* and *"Jump."*
 
 On these individually, add the sample behaviours "`SampleGroundedMovement`" and "`SampleAirMovement`" respectively.
 
-## Step 3 - Finish Setup
+## Step 4 - Finish Setup
 
 We will analyze what these behaviors do in a second, but to see them in action...
 
