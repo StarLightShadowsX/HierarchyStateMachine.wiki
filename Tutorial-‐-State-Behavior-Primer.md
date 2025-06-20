@@ -1,6 +1,6 @@
-Once your entity's StateMachine has been setup, you use StateBehaviors to add functionality to it.
+Once your entity's `StateMachine` has been setup, you use `StateBehavior`s to add functionality to it.
 
-The hierarchy of States chooses when functionality happens for the entity while StateBehaviors do that functionality.
+The hierarchy of `State`s chooses when functionality happens for the entity while StateBehaviors do that functionality.
 
 2 Sample StateBehaviors and a SampleScene have been provided in the package to demonstrate the general workflow.
 
