@@ -39,7 +39,7 @@ Upon creating the State it will be automatically registered as a child of the St
 
 ## Note - Hierarchy behaviour
 
-A StateMachine and a State can both hold States below them on the hierarchy. 3 types of States are denoted by the `StateType` enum for a State's role in the hierarchy.
+A `StateMachine` and a `State` can both hold States below them on the hierarchy. 3 types of States are denoted by the `StateType` enum for a State's role in the hierarchy.
 
 * `Machine` : The StateMachine in charge of everything
 * `Group` : A State that holds child States.
@@ -57,7 +57,7 @@ When an `End` State is active, [all relevant functionality callbacks](https://gi
 
 ## Note - Transition behaviour
 
-Any State can have the `Enter()` method called on them to tell the StateMachine to begin a transition to it.  
+Any `State` can have the `Enter()` method called on them to tell the StateMachine to begin a transition to it.  
 `OnExit` callbacks will be called from the starting State up the tree until reaching a State which contains the target below it on the hierarchy, before then calling `OnEnter` callbacks on all the previously-inactive States down the hierarchy until reaching the target. 
 
 If the target is a `Group` State, with any children, it will automatically continue the process selecting the first child until it finds an `End` State with no children.
@@ -68,9 +68,9 @@ If the target is a `Group` State, with any children, it will automatically conti
 
 ## Note - Tree building
 
-In order for a StateMachine to function, all the connections between it and its child states have to be established. 
+In order for a `StateMachine` to function, all the connections between it and its child states have to be established. 
 
-Some actions, like the creation of a State, will automatically set up **some** of these connections, but if a StateMachine is not labeled as "built", a process will run when the StateMachine is loaded to automatically build it, running through every State and setting up the connections. 
+Some actions, like the creation of a `State`, will automatically set up **some** of these connections, but if a StateMachine is not labeled as "built", a process will run when the StateMachine is loaded to automatically build it, running through every State and setting up the connections. 
 
 This is a costly operation to occur during gameplay, especially if many StateMachines, attached to numerous entities, are present. Therefore, it is possible and encouraged to build the tree in the editor.
 
