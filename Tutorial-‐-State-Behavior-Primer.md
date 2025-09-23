@@ -65,7 +65,7 @@ Adding existing StateBehaviors is good. Useful info for gameplay designers and o
 
 The MachineRigidBody, to give a brief overview, is a complex class that interfaces with Unity's RigidBody component to move the Object in a highly controllable fashion.
 
-[SampleGroundedMovement.cs](https://github.com/StarLightShadowsX/HierarchyStateMachine/blob/main/Runtime/Samples/SampleGroundedMovement.cs)
+[SampleGroundedMovement.cs](https://github.com/StarLightShadowsX/HierarchyStateMachine/blob/db616c0a38ce19d6c9ac1ddef3acdbbbd3870e89/Runtime/Samples/SampleGroundedMovement.cs)
 
 All StateBehaviors are, more likely than not, going to require a using statement for SLS.StateMachineH, as included on line 1 of both files.
 
@@ -98,7 +98,7 @@ This is another common practice in StateMachine use. While the `Enter()` method 
 
 Let's look at the other script.
 
-[SampleAirMovement.cs](https://github.com/StarLightShadowsX/HierarchyStateMachine/blob/main/Runtime/Samples/SampleAirMovement.cs)
+[SampleAirMovement.cs](https://github.com/StarLightShadowsX/HierarchyStateMachine/blob/db616c0a38ce19d6c9ac1ddef3acdbbbd3870e89/Runtime/Samples/SampleAirMovement.cs)
 
 On line 20 the method `Jump()` is defined. This function indeed starts by calling `Enter()`, on the State that this StateBehavior is attached too. Other logic for when the player first jump happens here as well, notably logic that uses parameters from this script, allowing all responsibility for jumping/upward movement to fall on this *"Jumping"* state.
 
